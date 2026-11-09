@@ -93,7 +93,7 @@ A suggested, editable schedule of Tasks for a Service, fitted into the Availabil
 _Avoid_: Timeline, itinerary
 
 **Pin**:
-A Task whose time the cook has fixed. Moving a Task pins it. The Plan never moves a pinned Task. If a pin breaks a rule (outside Availability, before its dependency, past shelf life), it stays where it is and shows as a conflict. Choosing a Task's Cook fixes the Cook, not the time.
+A Task whose time the cook has fixed. Moving a Task pins it. The Plan never moves a pinned Task. If a pin breaks a rule (outside Availability, before its dependency, past shelf life), it stays where it is and shows as a conflict. Unpinning a Task lets only that Task move; every other Task keeps its place. Choosing a Task's Cook fixes the Cook, not the time.
 _Avoid_: Lock (for time)
 
 **Unplaced Task**:
